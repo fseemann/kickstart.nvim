@@ -9,11 +9,14 @@ vim.o.shiftwidth = 2
 vim.o.softtabstop = 4
 
 return {
+  --  {
+  --    'supermaven-inc/supermaven-nvim',
+  --    config = function()
+  --      require('supermaven-nvim').setup {}
+  --    end,
+  --  },
   {
-    'supermaven-inc/supermaven-nvim',
-    config = function()
-      require('supermaven-nvim').setup {}
-    end,
+    'github/copilot.vim',
   },
   {
     'stevearc/oil.nvim',
