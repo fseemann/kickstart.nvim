@@ -23,4 +23,13 @@ set('n', '<C-M-k>', ':m -2<CR>==', { desc = 'Move up' })
 set('n', '<C-M-j>', ':m +1<CR>==', { desc = 'Move down' })
 set('v', '<C-M-j>', ":m '>+1<CR>gv=gv", { desc = 'Move down' })
 set('v', '<C-M-k>', ":m '<-2<CR>gv=gv", { desc = 'Move up' })
+
+set('n', '<leader>pwd', ':cd %:p:h', { desc = 'Set the wd to current folder.' })
+
+-- QWERTZ-friendly bracket mappings
+local modes = { 'n', 'v', 'o' }
+set(modes, 'ö', '[')
+set(modes, 'ä', ']')
+set(modes, 'Ö', '{')
+set(modes, 'Ä', '}')
 return {}
